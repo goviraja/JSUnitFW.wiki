@@ -1,0 +1,14 @@
+Welcome to the JSUnitFW wiki!
+
+ Commands to set up Protractor in your env :
+ 1) npm install -g protractor
+ 2) webdriver-manager update
+ 3) webdriver-manager start
+ 4) protractor ./test/protractor/conf.js
+
+files: version 1.0 
+
+1. conf.js  - Protractor configuration file
+2. ss-spec.js - Smartship test cases
+3. mochaConfig.js - Runner configuration for Mocha 
+4. env.js - Environment variables and parameters/config settings.
