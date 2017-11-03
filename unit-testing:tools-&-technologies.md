@@ -1,3 +1,3 @@
 Unit testing: Tools & Technologies
 
-Jamine : https://jasmine.github.io/
+Jasmine : https://jasmine.github.io/
