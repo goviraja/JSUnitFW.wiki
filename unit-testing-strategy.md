@@ -1,3 +1,12 @@
+Motivations: 
+
+* testing the front-end code for new web-elements & assertions
+* integration testing with browser for newly created web-elements
+* improves code stability/reliability 
+* used as a gate for front-end checkins 
+* used as a gate for CI/CD pipeline
+* helps to isolate the issues at integration level etc..
+
 
 **Testing NodeJs vs Testing Front-end**
 
