@@ -1,4 +1,5 @@
 Unit testing: Tools & Technologies
 
-Jasmine : https://jasmine.github.io/
-Mocha: https://mochajs.org/
+* https://docs.angularjs.org/guide/unit-testing
+* Jasmine : https://jasmine.github.io/
+* Mocha: https://mochajs.org/
