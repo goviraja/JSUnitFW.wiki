@@ -1,4 +1,4 @@
-Welcome to the JSUnitFW wiki!
+Welcome to the JSUnitFW(Javascript unit testing framework) wiki!
 
  Commands to set up Protractor in your env :
  1) npm install -g protractor
