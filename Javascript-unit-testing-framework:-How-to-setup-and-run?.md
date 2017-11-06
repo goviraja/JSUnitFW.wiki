@@ -3,7 +3,7 @@ Welcome to the JSUnitFW(Javascript unit testing framework) wiki!
  Commands to set up Protractor/Web-driver in your env :
  1) sudo npm install -g protractor
  2) sudo webdriver-manager update
- 3) webdriver-manager start
+ 3) webdriver-manager start   -leave it in a separate terminal 
  4) git clone https://github.com/goviraja/JSUnitFW.git on your local box and move on to "test" folder 
  5) protractor ./test/protractor/conf.js
 
