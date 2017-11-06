@@ -1,6 +1,6 @@
 Welcome to the JSUnitFW(Javascript unit testing framework) wiki!
 
- Commands to set up Protractor in your env :
+ Commands to set up Protractor/Web-driver in your env :
  1) npm install -g protractor
  2) webdriver-manager update
  3) webdriver-manager start
