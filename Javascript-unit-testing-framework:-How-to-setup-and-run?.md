@@ -4,7 +4,8 @@ Welcome to the JSUnitFW(Javascript unit testing framework) wiki!
  1) npm install -g protractor
  2) webdriver-manager update
  3) webdriver-manager start
- 4) protractor ./test/protractor/conf.js
+ 4) git clone https://github.com/goviraja/JSUnitFW.git on your local box and move on to "test" folder 
+ 5) protractor ./test/protractor/conf.js
 
 files: version 1.0 
 
