@@ -8,6 +8,9 @@ Welcome to the JSUnitFW(Javascript unit testing framework) wiki!
  5) git clone https://github.com/goviraja/JSUnitFW.git on your local box and move on to "test" folder 
  6) protractor ./test/protractor/conf.js
 
+Note: By default, it launches chrome browser, if you need to switch to firefox it will launch firefox.
+eg: protractor ./test/protractor/conf.js --browerName=firefox
+
 files: version 1.0 
 
 1. conf.js  - Protractor configuration file
