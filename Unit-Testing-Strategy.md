@@ -22,5 +22,5 @@ This way, you can test your front-end Javascript code in an actual browser envir
 In any type of software testing, there are two paradigms: there are unit tests, and there are integration tests. Different browser-based test runners lend themselves more naturally to each of these paradigms
 
 ***TO-DO**
-Please feel free to add number of runners/assertion packages like chai etc based on your wish!!!
+Please feel free to add any number of runners/assertion packages like chai,.. etc based on your wish!!!
 There are limitless ways to incorporate your favorites along with this one. 
