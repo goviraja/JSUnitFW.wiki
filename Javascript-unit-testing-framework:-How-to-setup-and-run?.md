@@ -1,5 +1,7 @@
 Welcome to the JSUnitFW(Javascript unit testing framework) wiki!
 
+Assumption: your local machine should have Node JS and NPM latest version!!!
+
  Commands to set up Protractor/Web-driver in your env :
  1) sudo npm install -g protractor
  2) sudo npm install protractor-jasmine2-screenshot-reporter
