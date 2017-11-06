@@ -9,7 +9,7 @@ Welcome to the JSUnitFW(Javascript unit testing framework) wiki!
  6) protractor ./test/protractor/conf.js
 
 Note: By default, it launches chrome browser, if you need to switch to firefox it will launch firefox.
-eg: protractor ./test/protractor/conf.js --browerName=firefox
+eg: protractor ./test/protractor/conf.js --browserName=firefox
 
 files: version 1.0 
 
