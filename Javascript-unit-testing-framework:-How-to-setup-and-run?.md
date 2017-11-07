@@ -1,8 +1,8 @@
 Welcome to the JSUnitFW(Javascript unit testing framework) wiki!
 
-Assumption: your local machine should have Node JS and NPM latest version!!!
+**Assumption**: your local machine should have Node JS and NPM latest version!!!
 
- Commands to set up Protractor/Web-driver in your env :
+**Setup**: Commands to set up Protractor/Web-driver in your env
  1) sudo npm install -g protractor
  2) sudo npm install protractor-jasmine2-screenshot-reporter
  3) sudo webdriver-manager update
@@ -13,9 +13,14 @@ Assumption: your local machine should have Node JS and NPM latest version!!!
 Note: By default, it launches chrome browser, if you need to switch to firefox it will launch firefox.
 eg: protractor ./test/protractor/conf.js --browserName=firefox
 
-files: version 1.0 
+**Files**: version 1.0 
 
 1. conf.js  - Protractor configuration file
 2. ss-spec.js - Smartship test cases
 3. mochaConfig.js - Runner configuration for Mocha 
 4. env.js - Environment variables and parameters/config settings.
+
+What we have now?:  Login/Logout scenario and you can build any scenarios based on your page implementations!!!
+
+**Reports**: please look at the reports at:  /test/protractor/screenshots
+Note: smartship-report.html is the report file for all your test cases.
